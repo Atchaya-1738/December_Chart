@@ -90,5 +90,5 @@ bullets(["The anchor assumes the latest market level persists for two months. It
 d.add_heading("8. Reproduce", 1)
 para("pip install -r requirements.txt; python src/pipeline.py; python score.py --predictions validation_predictions.csv "
      "--december-predictions data/december_chart_inputs.csv")
-d.save(R / "Freight_Rate_Report.docx")
-print("saved", R / "Freight_Rate_Report.docx")
+d.save(R / "Freight_Rate_Report_v2.docx")
+print("saved", R / "Freight_Rate_Report_v2.docx")
