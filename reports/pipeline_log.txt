@@ -1,0 +1,54 @@
+rate outliers flagged (excluded from metrics/anchor only): 677 (1.41%)
+                         fold                                           model    MAE   RMSE  MAPE  MAE_all_rows
+train Jan-May -> test Jun-Jul 1. baseline median $/mi (equip x distance band) 126.80 174.16  5.20        184.31
+train Jan-May -> test Jun-Jul    2. LightGBM, all features (incl. date-level)  52.67  78.79  2.23        110.83
+train Jan-May -> test Jun-Jul  3. + linear market term, tree on load features  54.39  84.84  2.23        112.53
+train Jan-May -> test Jun-Jul         4. + latest market-level anchor (FINAL)  50.28  79.63  2.06        108.46
+train Jan-Jun -> test Jul-Aug 1. baseline median $/mi (equip x distance band)  81.72 113.72  3.63        133.32
+train Jan-Jun -> test Jul-Aug    2. LightGBM, all features (incl. date-level)  63.34  90.35  2.97        115.11
+train Jan-Jun -> test Jul-Aug  3. + linear market term, tree on load features  56.75  80.62  2.70        108.66
+train Jan-Jun -> test Jul-Aug         4. + latest market-level anchor (FINAL)  51.49  75.02  2.40        103.46
+train Jan-Jul -> test Aug-Sep 1. baseline median $/mi (equip x distance band)  76.33 105.43  3.47        126.60
+train Jan-Jul -> test Aug-Sep    2. LightGBM, all features (incl. date-level)  73.18  97.47  3.38        123.35
+train Jan-Jul -> test Aug-Sep  3. + linear market term, tree on load features  77.13 104.76  3.41        127.31
+train Jan-Jul -> test Aug-Sep         4. + latest market-level anchor (FINAL)  65.00  91.23  2.87        115.33
+train Jan-Aug -> test Sep-Oct 1. baseline median $/mi (equip x distance band)  77.28 105.95  3.48        132.99
+train Jan-Aug -> test Sep-Oct    2. LightGBM, all features (incl. date-level)  88.67 113.18  3.84        144.05
+train Jan-Aug -> test Sep-Oct  3. + linear market term, tree on load features  87.40 115.81  3.68        142.78
+train Jan-Aug -> test Sep-Oct         4. + latest market-level anchor (FINAL)  59.12  85.02  2.52        114.90
+    train Jan-Sep -> test Oct 1. baseline median $/mi (equip x distance band)  76.50 104.02  3.48        136.67
+    train Jan-Sep -> test Oct    2. LightGBM, all features (incl. date-level)  74.02  97.18  3.31        134.02
+    train Jan-Sep -> test Oct  3. + linear market term, tree on load features  66.56  87.11  3.00        126.71
+    train Jan-Sep -> test Oct         4. + latest market-level anchor (FINAL)  41.76  60.64  1.85        102.30
+
+Mean over folds (clean rows):
+                                                   MAE  ...  MAE_all_rows
+model                                                   ...              
+1. baseline median $/mi (equip x distance band)  87.73  ...        142.78
+2. LightGBM, all features (incl. date-level)     70.38  ...        125.47
+3. + linear market term, tree on load features   68.45  ...        123.60
+4. + latest market-level anchor (FINAL)          53.53  ...        108.89
+
+[4 rows x 4 columns]
+
+final anchor (latest market level, log pts): +0.0165
+                      date  predicted_rate
+count                   31       31.000000
+mean   2025-12-16 00:00:00      821.363871
+min    2025-12-01 00:00:00      812.100000
+25%    2025-12-08 12:00:00      817.340000
+50%    2025-12-16 00:00:00      820.130000
+75%    2025-12-23 12:00:00      826.080000
+max    2025-12-31 00:00:00      830.890000
+std                    NaN        5.842018
+distance        0.791
+log_distance    0.162
+hav_ratio       0.011
+p_lon           0.010
+equip           0.010
+d_lon           0.006
+quote_signal    0.004
+weight          0.003
+p_lat           0.001
+d_lat           0.001
+dtype: float64

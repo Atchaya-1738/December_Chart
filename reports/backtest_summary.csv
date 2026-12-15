@@ -1,0 +1,5 @@
+model,MAE,RMSE,MAPE,MAE_all_rows
+1. baseline median $/mi (equip x distance band),87.73,120.65,3.85,142.78
+"2. LightGBM, all features (incl. date-level)",70.38,95.39,3.14,125.47
+"3. + linear market term, tree on load features",68.45,94.63,3.01,123.6
+4. + latest market-level anchor (FINAL),53.53,78.31,2.34,108.89

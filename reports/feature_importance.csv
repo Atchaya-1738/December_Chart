@@ -1,0 +1,16 @@
+,gain_share
+distance,0.7915
+log_distance,0.1619
+hav_ratio,0.0114
+p_lon,0.0103
+equip,0.0102
+d_lon,0.0063
+quote_signal,0.0037
+weight,0.0025
+p_lat,0.0008
+d_lat,0.0007
+market_index,0.0003
+bearing,0.0002
+mi_dev,0.0002
+mi_missing,0.0
+weight_missing,0.0

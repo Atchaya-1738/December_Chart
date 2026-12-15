@@ -1,0 +1,21 @@
+fold,model,MAE,RMSE,MAPE,MAE_all_rows
+train Jan-May -> test Jun-Jul,1. baseline median $/mi (equip x distance band),126.80332653092377,174.16039286006742,5.197466102575823,184.3072255538473
+train Jan-May -> test Jun-Jul,"2. LightGBM, all features (incl. date-level)",52.67174696694215,78.79128591983964,2.2251054963190877,110.82684473956792
+train Jan-May -> test Jun-Jul,"3. + linear market term, tree on load features",54.391332141467736,84.84163923757457,2.226396631585759,112.53391731407757
+train Jan-May -> test Jun-Jul,4. + latest market-level anchor (FINAL),50.28253699032645,79.63372692481354,2.0599966060897654,108.45574099626255
+train Jan-Jun -> test Jul-Aug,1. baseline median $/mi (equip x distance band),81.72310116916773,113.71543230988343,3.6279025021593534,133.31912803284902
+train Jan-Jun -> test Jul-Aug,"2. LightGBM, all features (incl. date-level)",63.34414862811898,90.3459578804431,2.9707366257771715,115.11493958607834
+train Jan-Jun -> test Jul-Aug,"3. + linear market term, tree on load features",56.752254322810934,80.62308448558805,2.7020526023157783,108.65987646638513
+train Jan-Jun -> test Jul-Aug,4. + latest market-level anchor (FINAL),51.49349424828429,75.01836447167074,2.4030955342504745,103.45558660219614
+train Jan-Jul -> test Aug-Sep,1. baseline median $/mi (equip x distance band),76.3298814784783,105.42561873005883,3.474389266409107,126.60425546096423
+train Jan-Jul -> test Aug-Sep,"2. LightGBM, all features (incl. date-level)",73.18109244174367,97.46582663799752,3.379124021448669,123.34946938882409
+train Jan-Jul -> test Aug-Sep,"3. + linear market term, tree on load features",77.13238065658338,104.75679002879752,3.4139382473786215,127.30609822298348
+train Jan-Jul -> test Aug-Sep,4. + latest market-level anchor (FINAL),64.99549952625826,91.23175958666484,2.869018591639511,115.32759767379223
+train Jan-Aug -> test Sep-Oct,1. baseline median $/mi (equip x distance band),77.28261365165926,105.95446473463676,3.483494279397031,132.98810408489865
+train Jan-Aug -> test Sep-Oct,"2. LightGBM, all features (incl. date-level)",88.67490956078822,113.18146988900283,3.837160591473304,144.05191304792055
+train Jan-Aug -> test Sep-Oct,"3. + linear market term, tree on load features",87.39528174348862,115.81264218913992,3.6836783986328108,142.77631990216497
+train Jan-Aug -> test Sep-Oct,4. + latest market-level anchor (FINAL),59.123340111557354,85.01723538619243,2.5191127564770435,114.90146751110159
+train Jan-Sep -> test Oct,1. baseline median $/mi (equip x distance band),76.5026062008576,104.01520617352185,3.4789507605565277,136.67103005958532
+train Jan-Sep -> test Oct,"2. LightGBM, all features (incl. date-level)",74.01872226145508,97.18084034829494,3.3074245072435513,134.01982986782747
+train Jan-Sep -> test Oct,"3. + linear market term, tree on load features",66.56132314742534,87.11175929646471,3.0028741844663522,126.71355660625531
+train Jan-Sep -> test Oct,4. + latest market-level anchor (FINAL),41.76454087075344,60.64339943483256,1.8511347649450751,102.30202241064868
